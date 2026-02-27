@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Forever With You 💖</title>
+<title>Will You Be My Valentine? 💖</title>
 
 <style>
 body {
@@ -23,17 +23,10 @@ body {
     padding: 40px;
     border-radius: 20px;
     box-shadow: 0 10px 25px rgba(0,0,0,0.2);
-    position: relative;
 }
 
 h1 {
     color: #ff4b6e;
-}
-
-img {
-    width: 150px;
-    border-radius: 50%;
-    margin-bottom: 15px;
 }
 
 button {
@@ -79,38 +72,18 @@ button {
     from { transform: translateY(100vh); opacity: 1; }
     to { transform: translateY(-10vh); opacity: 0; }
 }
-
-.ring {
-    font-size: 40px;
-    animation: bounce 1s infinite alternate;
-}
-
-@keyframes bounce {
-    from { transform: translateY(0); }
-    to { transform: translateY(-10px); }
-}
 </style>
 </head>
 
 <body>
 
-<!-- Background Romantic Music -->
-<audio autoplay loop>
-    <source src="https://www.bensound.com/bensound-music/bensound-romantic.mp3" type="audio/mp3">
-</audio>
-
 <div class="container" id="mainBox">
-
-    <!-- Replace photo.jpg with her image file -->
-    <img src="photo.jpg" alt="Her Photo">
-
     <h1>Will You Be My Valentine? 💖</h1>
 
     <div>
         <button id="yesBtn" onclick="accepted()">Yes 💘</button>
         <button id="noBtn" onclick="shrinkNo()">No 😢</button>
     </div>
-
 </div>
 
 <script>
@@ -124,7 +97,7 @@ const messages = [
     "Please think again 😭",
     "I'll buy you chocolate 🍫",
     "Don't break my heart 💔",
-    "Okay fine... but really? 😩"
+    "Last chance 😩"
 ];
 
 function shrinkNo() {
@@ -155,11 +128,10 @@ function accepted() {
         <h1 style="color:white; font-size:40px;">
         💖 Yessss! Forever Starts Now 💍❤️
         </h1>
-        <div class="ring">💍</div>
     `;
 }
 
-// Floating Hearts
+// Floating hearts
 function createHeart() {
     const heart = document.createElement("div");
     heart.classList.add("heart");
